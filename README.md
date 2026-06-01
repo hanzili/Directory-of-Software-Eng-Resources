@@ -212,6 +212,7 @@ Sponsored by:
 
 * [Codugh API Marketplace](https://www.codugh.com/?utm_source=github) - Earn from your API when developers use it.
 * [Github Student Pack](https://education.github.com/pack) - Get free access to the best developer tools in one place.
+* [Hanzilla Jobs](https://jobs.hanzilla.co/categories/software-engineering/) - Daily-updated Canadian student and recent-grad software engineering jobs, including internships, co-ops, new grad, junior, and entry-level roles.
 * [Visual Studio Dev Essentials](https://www.visualstudio.com/dev-essentials/) - Free learning resources and programming tools.
 * [Student Discounts in Tech](https://www.eggradients.com/discount-for-students) - A list of student discounts for tech related products
 * [Repl.it](https://repl.it/community) - Instant IDE to learn, build, collaborate, and host all in one place
